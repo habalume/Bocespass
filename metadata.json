@@ -1,0 +1,5 @@
+{
+  "name": "SmartPass - High School Hallway Management",
+  "description": "A streamlined hallway pass application for students to request bathroom or water breaks, with a real-time teacher dashboard and AI-powered hallway tips.",
+  "requestFramePermissions": []
+}

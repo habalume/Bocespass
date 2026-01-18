@@ -1,0 +1,17 @@
+
+{
+  "name": "SmartPass Hallway Management",
+  "short_name": "SmartPass",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Local classroom hallway pass manager.",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3233/3233497.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
